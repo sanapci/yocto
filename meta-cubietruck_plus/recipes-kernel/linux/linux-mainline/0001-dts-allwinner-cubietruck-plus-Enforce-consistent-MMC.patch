@@ -1,0 +1,28 @@
+From d3a637fc15c16acda773c22b173c18ff35502477 Mon Sep 17 00:00:00 2001
+From: OpenEmbedded <oe.patch@oe>
+Date: Fri, 10 Jan 2025 15:17:48 +0100
+Subject: [PATCH] dts: allwinner: cubietruck-plus: Enforce consistent MMC
+ numbering
+
+Signed-off-by: OpenEmbedded <oe.patch@oe>
+---
+ arch/arm/boot/dts/allwinner/sun8i-a83t-cubietruck-plus.dts | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/arch/arm/boot/dts/allwinner/sun8i-a83t-cubietruck-plus.dts b/arch/arm/boot/dts/allwinner/sun8i-a83t-cubietruck-plus.dts
+index 870993393..5025dbf6a 100644
+--- a/arch/arm/boot/dts/allwinner/sun8i-a83t-cubietruck-plus.dts
++++ b/arch/arm/boot/dts/allwinner/sun8i-a83t-cubietruck-plus.dts
+@@ -54,6 +54,9 @@ / {
+ 	aliases {
+ 		ethernet0 = &emac;
+ 		serial0 = &uart0;
++		mmc0 = &mmc0; /* MicroSD */
++		mmc1 = &mmc1; /* WiFi */
++		mmc2 = &mmc2; /* eMMC */
+ 	};
+ 
+ 	chosen {
+-- 
+2.43.0
+
