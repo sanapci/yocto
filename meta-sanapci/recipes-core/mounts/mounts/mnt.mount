@@ -1,0 +1,11 @@
+[Unit]
+Description=Mount torrent FS
+
+[Mount]
+What=
+Where=
+#Type=ext4
+#Options=defaults
+
+[Install]
+WantedBy=multi-user.target
